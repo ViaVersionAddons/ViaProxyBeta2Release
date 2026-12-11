@@ -103,7 +103,7 @@ public class Beta2ReleasePlugin extends ViaProxyPlugin {
             return;
         }
 
-        final String username = event.getProxyConnection().getGameProfile().getName();
+        final String username = event.getProxyConnection().getGameProfile().name();
         if (username == null) {
             return;
         }
